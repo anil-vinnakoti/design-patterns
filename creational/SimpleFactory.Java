@@ -1,4 +1,4 @@
-// ===================== Good Example =======================
+// ===================== Bad Example =======================
 class BadPaymentService {
     public void process(String type) {
         Payment payment;
@@ -14,6 +14,10 @@ class BadPaymentService {
         payment.pay();
     }
 }
+// Object creation logic scattered
+// Hard to maintain
+// Tight coupling
+
 // ===================== Good Example =======================
 class PaymentFactory {
     public static Payment create(String type) {
@@ -25,6 +29,9 @@ class PaymentFactory {
         throw new IllegalArgumentException("Invalid type");
     }
 }
+// Centralized creation
+// Cleaner code
+// Still violates OCP when adding new type
 
 // usage
 Payment payment = PaymentFactory.create("upi");

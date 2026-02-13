@@ -7,6 +7,7 @@ class BadVehicleFactory {
         throw new RuntimeException();
     }
 }
+// Every new vehicle → modify factory → OCP violation.
 
 // ===================== Good Example =======================
 interface Vehicle {
@@ -45,3 +46,6 @@ class CityLogistics extends Logistics{
         return new Car();
     }
 }
+// No modification
+// Extend by adding subclass
+// True OCP  

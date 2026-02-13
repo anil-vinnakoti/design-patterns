@@ -12,6 +12,9 @@ class User {
         this.phone = phone;
     }
 }
+// Hard to read
+// Parameter confusion
+// Not flexible
 
 // ===================== Good Example =======================
 class User{
@@ -58,6 +61,10 @@ class User{
         }
     }
 }
+
+// Readable
+// Flexible
+// Immutable
 
 
 // usage
